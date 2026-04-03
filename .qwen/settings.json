@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(svelte.dev)",
+      "Bash(npm install *)",
+      "WebFetch(github.com)",
+      "WebFetch(6tail.cn)",
+      "Bash(npm run *)",
+      "Bash(node *)"
+    ]
+  },
+  "$version": 3
+}
